@@ -1,0 +1,31 @@
+[IDEA]
+
+name = The Cat Waited At The Shelter Gate
+
+# Hook (opening image prompt)
+
+hook_image_prompt = A raw, unfiltered eye-level mobile phone photograph showing the entrance of an old rural animal shelter during cold late autumn. A rusty metal gate stands half open. Sitting directly in front of it is a small orange-and-white rescue cat with messy fur and a faded blue collar. Next to the cat lies a worn dog toy rope with bite marks. In the background, inside the fenced yard, a young Golden Retriever puppy is being carried away by a family toward a car. The puppy is looking back toward the cat. Flat cloudy daylight, muted colors, slightly desaturated, realistic dirt textures, no cinematic grading, iPhone realism, vertical 9:16.
+
+# Grid 1 (story panel 1 — uses Hook image as reference)
+
+grid1_image_prompt = A 2x3 grid of six borderless raw mobile phone photographs continuing the emotional story. Visual consistency with the orange-white rescue cat, blue collar, Golden Retriever puppy, old shelter entrance and muted autumn colors.
+Panel 1: Interior shelter room. The puppy and cat sleep together inside a small blanket basket.
+Panel 2: Outdoor shelter yard. The puppy and cat play together with the rope toy lying on dusty ground.
+Panel 3: Close eye-level shot. The puppy licks the cat while the cat closes its eyes peacefully.
+Panel 4: Shelter entrance. A smiling family kneels beside the Golden Retriever puppy preparing adoption papers.
+Panel 5: The puppy is being carried toward the parked car while looking back toward the gate.
+Panel 6: The orange-white cat sits alone at the shelter gate after sunset. The rope toy lies beside it.
+Lighting and Atmosphere: Cloudy autumn daylight, muted colors, realistic shelter environment, no cinematic grading, raw iPhone look, borderless 2x3 grid.
+
+# Grid 2 (story panel 2 — uses Grid 1 image as reference)
+
+grid2_image_prompt = A 2x3 grid of six borderless raw mobile phone photographs continuing the story with visual consistency: orange-white cat with blue collar, Golden Retriever puppy, realistic rural environment.
+Panel 1: Winter morning outside the shelter. Snow on the ground. The cat still waits near the same gate.
+Panel 2: Wide road shot. A family car stops outside the shelter.
+Panel 3: Car door opens. The now slightly older Golden Retriever jumps out excitedly.
+Panel 4: The dog runs at full speed toward the shelter gate.
+Panel 5: Emotional reunion. The Golden Retriever reaches the cat and presses its head against it.
+Panel 6: Final eye-level photo. The family walks away together carrying both the cat and dog. The old rope toy remains on the empty ground near the shelter gate.
+Lighting and Atmosphere: Cold winter daylight, realistic snow textures, muted colors, raw phone camera aesthetic, no cinematic look, borderless 2x3 grid.
+
+[END IDEA]

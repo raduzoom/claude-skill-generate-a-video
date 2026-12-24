@@ -1,0 +1,31 @@
+[IDEA]
+
+name = The Warrior And The Arrow
+
+# Hook (opening image prompt)
+
+hook_image_prompt = A raw, dramatic eye-level image of a lone ancient warrior standing motionless in the middle of a battlefield at dawn. Arrows are frozen mid-air around him, inches away from impact. Broken shields, dust, fallen banners, smoke in the distance. The warrior remains calm, eyes forward, hand resting on his sword but not drawing it. Cold blue dawn light, realistic textures, cinematic realism, vertical 9:16.
+
+# Grid 1 (story panel 1 — uses Hook image as reference)
+
+grid1_image_prompt = A 2x3 grid of six cinematic action panels with the same warrior.
+Panel 1: Young warrior training alone in heavy rain while others rest.
+Panel 2: Enemy soldiers mocking him while he remains silent.
+Panel 3: Warrior carrying stones uphill alone at sunrise.
+Panel 4: Close-up — someone insults him face to face. He does not react.
+Panel 5: Battlefield preparation. Others panic while he calmly sharpens his sword.
+Panel 6: Return to battlefield. The warrior stands still as arrows fly.
+Atmosphere: realism, dust, sweat, grit, muted colors, cinematic stoic energy.
+
+# Grid 2 (story panel 2 — uses Grid 1 image as reference)
+
+grid2_image_prompt = A 2x3 action finale grid.
+Panel 1: Enemy army charging full speed.
+Panel 2: Everyone around him begins retreating.
+Panel 3: Warrior takes one calm breath and steps forward alone.
+Panel 4: Close-up of determined eyes.
+Panel 5: He raises his sword and leads the counterattack.
+Panel 6: Sunset aftermath. Battlefield quiet. Warrior sits alone cleaning his sword while others celebrate behind him.
+Atmosphere: dust, motion, realism, stoic strength.
+
+[END IDEA]
